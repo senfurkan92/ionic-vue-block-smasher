@@ -1,0 +1,7 @@
+{
+  "name": "ionic-vue-2dtennis",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
